@@ -3,7 +3,7 @@ name: consultar-numeros-de-parte
 description: Identifica números de parte de hardware HPE, HP, Dell, ASUS, Lenovo y otras marcas; verifica especificaciones, compatibilidad y reemplazos con fuentes oficiales. Usa esta habilidad cuando el usuario pregunte qué es un N/P, MPN, SKU, FRU, Spare o DP/N, compare códigos o pida verificar qué pieza corresponde a un equipo.
 ---
 
-# Consulta de números de parte
+# Atlas de Refacciones
 
 ## Verificar la pieza
 

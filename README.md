@@ -1,12 +1,10 @@
-# Consulta de números de parte
+# Atlas de Refacciones
 
-Habilidad para identificar números de parte de hardware y verificar especificaciones, compatibilidad y reemplazos con documentación del fabricante. Distingue un número comercial de un repuesto, un ensamble o un SKU del distribuidor.
-
-Al consultar una pieza, devuelve una descripción en español, **en mayúsculas y en una sola línea**, lista para cotizar. No incluye el número de parte en esa descripción, salvo que lo pidas. Después añade una explicación breve, aclara qué incluye o qué falta confirmar y enlaza la fuente oficial que respalda el resultado.
+Identifica números de parte de hardware y verifica especificaciones, compatibilidad y reemplazos con documentación del fabricante. Distingue número comercial, repuesto, ensamble y SKU. La primera línea de respuesta está en español y mayúsculas, lista para cotizar, sin repetir el número de parte salvo que lo pidas. Después añade una explicación breve y la fuente oficial.
 
 ## Instalar en Codex
 
-Este repositorio es privado. Para clonarlo o descargarlo necesitas acceso autorizado en GitHub. En una terminal, después de autenticarte con tu cuenta de GitHub:
+Este repositorio es privado. Necesitas acceso autorizado en GitHub para clonarlo.
 
 ```bash
 git clone https://github.com/jeftezmont/consultar-numeros-de-parte.git
@@ -14,4 +12,4 @@ mkdir -p ~/.agents/skills
 cp -R consultar-numeros-de-parte/skills/consultar-numeros-de-parte ~/.agents/skills/
 ```
 
-Copia la carpeta completa, no solo `SKILL.md`, para conservar la referencia de fabricantes. En Codex, prueba: «Usa $consultar-numeros-de-parte para verificar este N/P y decirme qué incluye».
+Copia la carpeta completa para conservar las referencias. En Codex, prueba: «Usa $consultar-numeros-de-parte. Verifica este N/P y dime qué incluye.».
