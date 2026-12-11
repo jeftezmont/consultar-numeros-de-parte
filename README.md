@@ -1,5 +1,7 @@
 # Calibre
 
+> La versión mantenida de Calibre vive en [jeftezmont/calibre](https://github.com/jeftezmont/calibre). Este repositorio conserva la versión anterior.
+
 Skill para identificar hardware, comprobar compatibilidad y preparar cotizaciones. Reúne **Atlas de Refacciones**, **Atlas Repuestos** y **Atlas Mac**. El nombre anterior de la skill unificada era Workbench.
 
 ## Qué abarca
@@ -38,9 +40,9 @@ flowchart TD
 ## Instalar en Codex
 
 ```bash
-git clone https://github.com/jeftezmont/consultar-numeros-de-parte.git
+git clone https://github.com/jeftezmont/calibre.git
 mkdir -p ~/.agents/skills
-cp -R consultar-numeros-de-parte/skills/calibre ~/.agents/skills/
+cp -R calibre/skills/calibre ~/.agents/skills/
 ```
 
 Copia la carpeta completa: las referencias forman parte de la skill. Las versiones anteriores siguen disponibles; activa Calibre para las nuevas consultas.
