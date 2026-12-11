@@ -1,0 +1,14 @@
+interface:
+  display_name: Calibre
+  short_description: Verifica refacciones, Macs y cotizaciones
+  default_prompt: Usa $calibre para identificar la pieza, verificar compatibilidad
+    y preparar la descripción.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
